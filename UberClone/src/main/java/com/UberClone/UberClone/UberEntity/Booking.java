@@ -24,4 +24,9 @@ public class Booking extends BaseModel {
     private LocalDate endTime;
     private LocalDate TotalDistance;
 
+    @ManyToOne(cascade = CascadeType.ALL)
+    private Driver driver;
+
+    @ManyToOne(cascade = CascadeType.ALL)
+    private Passengers passengers;
 }
